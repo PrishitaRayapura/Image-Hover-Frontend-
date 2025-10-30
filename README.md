@@ -45,7 +45,6 @@ Follow these steps to set up and run the project locally.
 
 ### 1️⃣ Clone the repository
 
-```bash
 git clone https://github.com/your-username/creative-image-hover-effect.git
 
 2️⃣ Navigate to the project folder
@@ -69,6 +68,11 @@ Hover State
 Expanded View
 
 <img width="1903" height="813" alt="Screenshot (5)" src="https://github.com/user-attachments/assets/a2db6b1e-4c73-4b82-bff3-6659377b2038" />
+
+
+https://github.com/user-attachments/assets/f5f0e7fb-3ec0-4222-b635-b769531ede02
+
+
 
 🧩 Code Overview
 HTML
